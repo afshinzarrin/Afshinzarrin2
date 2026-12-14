@@ -4,7 +4,4 @@ Goooood
 Best
 nice
 gooooo
-momo
-happ
-hng
-ryhr
+mom
